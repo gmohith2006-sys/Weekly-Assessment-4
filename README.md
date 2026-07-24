@@ -147,7 +147,6 @@ The assessment uses a relational database with three interconnected tables:
 
 ## 📁 Files Included
 
-- `bookmart_setup.sql` - Database schema and sample data
 - `Week4_Assessment_G_Mohit.sql` - Individual submission file
 - `README.md` - This documentation file
 
